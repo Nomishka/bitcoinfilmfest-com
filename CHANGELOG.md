@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-28 — Always-free BFF’27 passes and The New Radical
+
+- Distinguished the always-free Artist Pass and Volunteer Pass from the paid Pre-Release Pass, with separate artwork and contact links.
+- Expanded The New Radical with festival, release and reception notes, updated viewing links and a trailer that spans the visible cinema screen.
+
 ## 2026-12-24 — Restore the films page and PoWies styling
 
 - Closed two CSS blocks in `cinema-frame.css` that lost their closing brace in the #151 and #106 merges. Browsers ignored every style after the first one, which broke the header and list on `/cinema/films/` and the whole look of `/powies/`.

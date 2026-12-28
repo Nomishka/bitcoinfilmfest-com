@@ -150,7 +150,7 @@ layout: default
       {% assign vimeo_id = trailer_url | split: 'vimeo.com/' | last | split: '?' | first | split: '#' | first | split: '/' | first | strip %}
     {% endif %}
 
-    <section class="cinema-trailer">
+    <section class="cinema-trailer{% if page.trailer_full_width %} cinema-trailer--wide{% endif %}">
       <p class="section-label">{{ page.trailer_label | default: 'Trailer' }}</p>
       {% if youtube_id != '' %}
         <div class="cinema-trailer-embed">
