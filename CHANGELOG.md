@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-28 — Add the Roxom company profile
+
+- Added Roxom to the Cinema company directory, with a link to its official 2026 recap.
+
 ## 2026-12-24 — Restore the films page and PoWies styling
 
 - Closed two CSS blocks in `cinema-frame.css` that lost their closing brace in the #151 and #106 merges. Browsers ignored every style after the first one, which broke the header and list on `/cinema/films/` and the whole look of `/powies/`.
