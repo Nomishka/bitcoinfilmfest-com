@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "summary": {
-    "generated_routes": 272,
-    "public_indexable_routes": 232,
-    "shared_core_pages": 22,
+    "generated_routes": 273,
+    "public_indexable_routes": 233,
+    "shared_core_pages": 23,
     "film_profiles": 78,
     "company_profiles": 19,
     "people_profiles": 44,
@@ -18,9 +18,9 @@
     "excluded_or_separate": 4
   },
   "count_notes": [
-    "Generated routes = 22 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 19 company profiles + 44 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 272.",
-    "Public/indexable routes = 232; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 232 pages plus 2 PDFs (234 entries).",
-    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-23 production-config build."
+    "Generated routes = 23 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 19 company profiles + 44 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 273.",
+    "Public/indexable routes = 233; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 233 pages plus 2 PDFs (235 entries).",
+    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-28 production-config build."
   ],
   "categories": [
     {
@@ -41,6 +41,7 @@
         {"route": "/cinema/films/", "title": "Films", "source": "site/cinema-films.md", "status": "implemented"},
         {"route": "/cinema/companies/", "title": "Companies", "source": "site/cinema-companies.md", "status": "implemented"},
         {"route": "/cinema/people/", "title": "Filmmakers", "source": "site/cinema-people.md", "status": "implemented"},
+        {"route": "/cinema/trailers/", "title": "Trailers", "source": "site/cinema-trailers.md", "status": "implemented"},
         {"route": "/credits/", "title": "Credits", "source": "site/credits.md", "status": "implemented"},
         {"route": "/gallery/", "title": "Photo gallery", "source": "site/gallery.md", "status": "implemented"},
         {"route": "/27/ticket-terms/", "title": "BFF’27 ticket terms and privacy", "source": "site/27-ticket-terms.md", "status": "implemented"},

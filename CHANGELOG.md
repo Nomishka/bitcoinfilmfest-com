@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-28 — Add the trailers page
+
+- New page `/cinema/trailers/`: 70 Bitcoin film trailers and teasers from the Bitcoin FilmFest YouTube playlist, with a player, a thumbnail grid and links to film pages. The Cinema page links to it.
+
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
 - Distinguished the always-free Artist Pass and Volunteer Pass from the paid Pre-Release Pass, with separate artwork and contact links.
