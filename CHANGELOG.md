@@ -5,6 +5,7 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-12-28 — Add the trailers page
 
 - New page `/cinema/trailers/`: 70 Bitcoin film trailers and teasers from the Bitcoin FilmFest YouTube playlist, with a player, a thumbnail grid and links to film pages. The Cinema page links to it.
+- Trailer players on film pages, series pages and the trailers page now fill the whole cinema screen width.
 
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
