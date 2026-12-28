@@ -2643,6 +2643,11 @@ body.is-navigating {
   margin-inline: calc(50% - var(--trailer-w) / 2);
 }
 
+/* Opt-in: keep the full projection width even on a short laptop window. */
+.cinema-trailer--wide .cinema-trailer-embed {
+  --trailer-w: calc(100cqw - 2 * var(--frame-side));
+}
+
 /* The Warsaw map on /26/ also runs edge to edge across the screen. */
 .edition-page--bff26 .map-wrap {
   width: 100cqw;
@@ -5705,6 +5710,66 @@ body:has(.edition-page--bff26) .topnav .nav-link {
 .bff27-btn { display:inline-block; padding:var(--space-sm) var(--space-lg); border:1px solid var(--color-accent); border-radius:var(--radius-control); background:var(--color-accent); color:var(--color-ink); font-family:var(--font-display); font-size:var(--text-sm); letter-spacing:.06em; text-decoration:none; text-transform:uppercase; }
 .bff27-btn--soon { border-style:dashed; background:transparent; color:var(--color-accent); cursor:not-allowed; }
 .bff27-subhead { margin-block:var(--space-3xl) var(--space-md); font-size:var(--text-md); letter-spacing:.04em; text-transform:uppercase; }
+
+.bff27-special-passes { margin-block-end: var(--space-2xl); }
+.bff27-special-passes > p { margin-block: 0 var(--space-lg); }
+.bff27-special-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.bff27-special-pass {
+  --ticket-paper: #f8db9d;
+  --ticket-stub: #fac26b;
+  --ticket-ink: #44260e;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  background: var(--ticket-paper);
+  color: var(--ticket-ink);
+  border: 1px solid currentColor;
+  border-radius: .45rem;
+}
+.bff27-special-pass--volunteer {
+  --ticket-paper: #d8e7f8;
+  --ticket-stub: #add1f1;
+  --ticket-ink: #152e50;
+}
+.bff27-special-pass__body { padding: clamp(.8rem, 2.2vw, 1.5rem); }
+.bff27-special-pass h4 { color: inherit; font-size: clamp(1.15rem, 2.1vw, 1.65rem); margin: 0 0 .45rem; }
+.bff27-special-pass p { color: inherit; margin: 0 0 .55rem; }
+.bff27-special-pass a {
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.bff27-special-pass__stub {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .75rem;
+  padding: .7rem;
+  border-inline-start: 1px dashed currentColor;
+  border-radius: 0 .4rem .4rem 0;
+  background: var(--ticket-stub);
+  font: 700 .72rem/1.15 'Courier New', monospace;
+  text-transform: uppercase;
+  text-align: center;
+}
+.bff27-special-pass__mark {
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: repeating-conic-gradient(currentColor 0deg 1deg, transparent 1deg 45deg);
+}
+.bff27-special-pass--volunteer .bff27-special-pass__mark {
+  block-size: 1.45rem;
+  border-radius: .15rem;
+  background: repeating-linear-gradient(135deg, currentColor 0 2px, transparent 2px 7px) top / 100% 38% no-repeat;
+}
+@media (max-width: 48rem) {
+  .bff27-special-grid { grid-template-columns: 1fr; }
+}
 .bff27-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-block:1px solid color-mix(in oklch,currentColor 38%,transparent); }
 .bff27-stats p { display:flex; min-width:0; flex-direction:column; gap:var(--space-2xs); margin:0; padding:var(--space-md); border-inline-end:1px dashed color-mix(in oklch,currentColor 38%,transparent); }
 .bff27-stats p:last-child { border-inline-end:0; }

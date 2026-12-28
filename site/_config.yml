@@ -19,6 +19,9 @@ contact_email: "info@bitcoinfilmfest.com"
 # If this is emptied the button falls back to /join/.
 join_filmmakers_url: "https://docs.google.com/forms/d/e/1FAIpQLSc82TqzPmlC0YO0XiUzkxPrhQZddr0NKO62fI37buGeVpShBQ/viewform"
 
+# Public contribution form; includes the festival volunteer interest option.
+volunteer_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSe4Chgj-HY_H6d5fz8Ol8C6DmbGKiumopAMgZQKqqj_U7HQCw/viewform"
+
 # Shared menu and footer links live in _data/navigation.yml so collaborators
 # can edit structure without touching layout markup or site metadata.
 
