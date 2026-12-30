@@ -2,6 +2,13 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-29 — Partners page, patrons on edition pages, donations and the Artist Pass form
+
+- New `/partners/` page: every sponsor, media partner, community and venue from BFF’23 to BFF’26 on one wall, with a link to the friends of each edition. `/sponsors/` forwards to it, and `/sponsor/` (Become a Friend) links to it.
+- BFF’23, BFF’24 and BFF’25 show their patrons and friends as logos, all from one file, `_data/partners.yml`.
+- `/join/` (Contribute) has a “Patrons of Culture” carousel and a Donate button: a Lightning invoice by QR code, plus an on-chain address. The dialog is in `assets/js/support.js`; nothing is stored on the site.
+- The Artist Pass on `/27/` opens its application form instead of an e-mail.
+
 ## 2026-12-29 — Pre-Release Pass extended by one week
 
 - The Pre-Release Pass is now on sale until 7 January 2027 (was 31 December 2026) on `/27/` and in the BFF’26 press FAQ, English and Polish. Price (55,555 sats) and the 100-ticket cap are unchanged.
