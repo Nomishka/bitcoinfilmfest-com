@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Reel: one date per day
+
+- News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.
+
 ## 2026-12-30 — Partners page, patrons on edition pages, donations and the Artist Pass form
 
 - New `/partners/` page: every sponsor, media partner, community and venue from BFF’23 to BFF’26 on one wall, with a link to the friends of each edition. `/sponsors/` forwards to it, and `/sponsor/` (Become a Friend) links to it.
