@@ -2,10 +2,22 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-29 — Pre-Release Pass extended by one week
+
+- The Pre-Release Pass is now on sale until 7 January 2027 (was 31 December 2026) on `/27/` and in the BFF’26 press FAQ, English and Polish. Price (55,555 sats) and the 100-ticket cap are unchanged.
+
+## 2026-12-29 — Profiles for Unknown Certainty and JD
+
+- Added a company page for Unknown Certainty, partner of BFF’25 and sponsor of The PoWies, and a profile for its founder JD, a PoWies 2025 judge. Site map counts updated: 274 generated routes, 234 public.
+
 ## 2026-12-28 — Add the trailers page
 
 - New page `/cinema/trailers/`: 70 Bitcoin film trailers and teasers from the Bitcoin FilmFest YouTube playlist, with a player, a thumbnail grid and links to film pages. The Cinema page links to it.
 - Trailer players on film pages, series pages and the trailers page now fill the whole cinema screen width.
+
+## 2026-12-28 — Add the Roxom company profile
+
+- Added Roxom to the Cinema company directory, with a link to its official 2026 recap.
 
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
