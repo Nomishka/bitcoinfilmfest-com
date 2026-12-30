@@ -2,12 +2,17 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
-## 2026-12-29 — Partners page, patrons on edition pages, donations and the Artist Pass form
+## 2026-12-30 — Partners page, patrons on edition pages, donations and the Artist Pass form
 
 - New `/partners/` page: every sponsor, media partner, community and venue from BFF’23 to BFF’26 on one wall, with a link to the friends of each edition. `/sponsors/` forwards to it, and `/sponsor/` (Become a Friend) links to it.
 - BFF’23, BFF’24 and BFF’25 show their patrons and friends as logos, all from one file, `_data/partners.yml`.
 - `/join/` (Contribute) has a “Patrons of Culture” carousel and a Donate button: a Lightning invoice by QR code, plus an on-chain address. The dialog is in `assets/js/support.js`; nothing is stored on the site.
 - The Artist Pass on `/27/` opens its application form instead of an e-mail.
+
+## 2026-12-29 — Reel: corrected dates and links
+
+- Corrected 34 Chronicle entries: dates now show the day of the event or article, dead and homepage links point to a page that carries the story, and a few headlines match their source. This includes 13 corrections prepared on 5 December that had not reached the site.
+- Removed one duplicate notice about BFF’26. The Chronicle now has 150 entries.
 
 ## 2026-12-29 — Pre-Release Pass extended by one week
 
@@ -16,6 +21,15 @@ Short, human-readable record of public website changes. One dated entry is requi
 ## 2026-12-29 — Profiles for Unknown Certainty and JD
 
 - Added a company page for Unknown Certainty, partner of BFF’25 and sponsor of The PoWies, and a profile for its founder JD, a PoWies 2025 judge. Site map counts updated: 274 generated routes, 234 public.
+
+## 2026-12-28 — Add the trailers page
+
+- New page `/cinema/trailers/`: 70 Bitcoin film trailers and teasers from the Bitcoin FilmFest YouTube playlist, with a player, a thumbnail grid and links to film pages. The Cinema page links to it.
+- Trailer players on film pages, series pages and the trailers page now fill the whole cinema screen width.
+
+## 2026-12-28 — Add the Roxom company profile
+
+- Added Roxom to the Cinema company directory, with a link to its official 2026 recap.
 
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
