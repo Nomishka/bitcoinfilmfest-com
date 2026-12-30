@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-30 — Reel: one date per day
+
+- News from the same day now sits under one date in the Chronicle. Each note keeps its own “Read more” link.
+
 ## 2026-12-29 — Reel: corrected dates and links
 
 - Corrected 34 Chronicle entries: dates now show the day of the event or article, dead and homepage links point to a page that carries the story, and a few headlines match their source. This includes 13 corrections prepared on 5 December that had not reached the site.

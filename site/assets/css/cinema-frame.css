@@ -2108,6 +2108,21 @@ body.is-navigating {
   color: var(--color-ink);
 }
 
+/* Several notes on one date sit in one column, split by a dashed rule. */
+.chronicle-notes {
+  display: grid;
+  gap: var(--space-md);
+  min-width: 0;
+}
+.chronicle-body + .chronicle-body {
+  padding-block-start: var(--space-md);
+  border-block-start: var(--rule-thin) dashed var(--color-rule);
+}
+.chronicle-body .chronicle-more {
+  display: inline-block;
+  margin-block-start: var(--space-3xs);
+  color: var(--color-muted);
+}
 .chronicle-body {
   min-width: 0;
   max-width: var(--prose-max);
