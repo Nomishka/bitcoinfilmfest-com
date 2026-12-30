@@ -4,13 +4,13 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 
 ## Current build counts (verified 2026-12-23)
 
-- Generated HTML routes: 272
-- Public/indexable routes: 232
+- Generated HTML routes: 274
+- Public/indexable routes: 234
 - Shared/core pages: 22 (including this generated sitemap)
 - Compatibility redirect outputs: 37
 - Film profiles: 78
-- Company profiles: 19
-- Filmmaker profiles: 44 (`/cinema/people/`)
+- Company profiles: 20
+- Filmmaker profiles: 45 (`/cinema/people/`)
 - Newsletter detail pages: 0
 - Reel detail pages: 30
 - Press room pages: 34 (`/26/press/`, EN/PL hub, info-base and article pages)
@@ -62,8 +62,8 @@ The 37 compatibility outputs and `/sitemap/` are listed separately so the indexa
 ### Collection routes
 
 - 78 film details under `/cinema/films/<slug>/`, from `site/_films/`.
-- 19 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
-- 44 filmmaker details under `/cinema/people/<slug>/`, from `site/_people/`.
+- 20 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
+- 45 filmmaker details under `/cinema/people/<slug>/`, from `site/_people/`.
 - 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
 - 1 standalone `/presskit/` branding book with 14 copied public download assets from the verified local `logos-page` source.
