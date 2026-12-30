@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-29 — Pre-Release Pass extended by one week
+
+- The Pre-Release Pass is now on sale until 7 January 2027 (was 31 December 2026) on `/27/` and in the BFF’26 press FAQ, English and Polish. Price (55,555 sats) and the 100-ticket cap are unchanged.
+
 ## 2026-12-29 — Profiles for Unknown Certainty and JD
 
 - Added a company page for Unknown Certainty, partner of BFF’25 and sponsor of The PoWies, and a profile for its founder JD, a PoWies 2025 judge. Site map counts updated: 274 generated routes, 234 public.
