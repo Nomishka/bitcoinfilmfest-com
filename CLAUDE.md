@@ -4,13 +4,16 @@
 
 ## Start of every session
 
-1. Fetch the latest `main` from `itstomekk/bitcoinfilmfest-com` and start a new branch from it. Forks can be behind.
+1. Before any change, run `git pull` on the latest `main` from `itstomekk/bitcoinfilmfest-com`, then start a new branch from it. Forks can be behind.
 2. Read the knowledge base before editing: `HANDOFF-CURRENT.md`, the latest entries in `BUILD-LOG.md`, `COLLABORATION.md`, and any `docs/context/` file for the edition being changed.
 
 ## Making changes
 
 - Never push to `main`. Every change goes on its own branch and through a pull request into `itstomekk/bitcoinfilmfest-com`.
-- Keep each pull request small and about one thing.
+- Name the branch after the change it contains:
+  - fixes: `bugfix/<what-is-fixed>`, for example `bugfix/broken-reel-link`
+  - new features: `feat/<what-is-added>`, for example `feat/film-search`
+- One change per pull request. A second change gets its own branch and pull request.
 - Run the gates in `AGENTS.md` first. Changes under `site/` need a dated `CHANGELOG.md` entry.
 - This repository is public. Never commit secrets, contacts, contracts or private notes.
 - Ask before pushing, opening a pull request or merging.
