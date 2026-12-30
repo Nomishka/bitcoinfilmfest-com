@@ -2,6 +2,10 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-29 — Profiles for Unknown Certainty and JD
+
+- Added a company page for Unknown Certainty, partner of BFF’25 and sponsor of The PoWies, and a profile for its founder JD, a PoWies 2025 judge. Site map counts updated: 274 generated routes, 234 public.
+
 ## 2026-12-28 — Always-free BFF’27 passes and The New Radical
 
 - Distinguished the always-free Artist Pass and Volunteer Pass from the paid Pre-Release Pass, with separate artwork and contact links.
