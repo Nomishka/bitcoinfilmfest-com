@@ -1,10 +1,9 @@
 ---
-date: 2025-12-01
-date_precision: month
+date: 2025-12-12
+date_precision: day
 news_id: N0048
 source: decrypt.co
 url: https://decrypt.co/352165/jennifer-garner-to-star-in-netflix-crypto-comedy-one-attempt-remaining
-display_date: Dec 2025
 source_url: https://decrypt.co/352165/jennifer-garner-to-star-in-netflix-crypto-comedy-one-attempt-remaining
 category: cinema
 ---

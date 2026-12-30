@@ -2,6 +2,11 @@
 
 Short, human-readable record of public website changes. One dated entry is required for every source change that affects the website.
 
+## 2026-12-29 — Reel: corrected dates and links
+
+- Corrected 34 Chronicle entries: dates now show the day of the event or article, dead and homepage links point to a page that carries the story, and a few headlines match their source. This includes 13 corrections prepared on 5 December that had not reached the site.
+- Removed one duplicate notice about BFF’26. The Chronicle now has 150 entries.
+
 ## 2026-12-29 — Pre-Release Pass extended by one week
 
 - The Pre-Release Pass is now on sale until 7 January 2027 (was 31 December 2026) on `/27/` and in the BFF’26 press FAQ, English and Polish. Price (55,555 sats) and the 100-ticket cap are unchanged.

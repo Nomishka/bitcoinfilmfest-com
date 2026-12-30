@@ -1,10 +1,9 @@
 ---
-date: 2024-11-01
-date_precision: month
+date: 2024-11-25
+date_precision: day
 news_id: N0007
 source: deadline.com
 url: https://deadline.com/2024/11/sophia-banks-bitcoin-founder-satoshi-nakamoto-1236186968/
-display_date: Nov 2024
 source_url: https://deadline.com/2024/11/sophia-banks-bitcoin-founder-satoshi-nakamoto-1236186968/
 category: cinema
 ---
