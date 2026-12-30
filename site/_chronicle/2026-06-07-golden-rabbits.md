@@ -1,9 +1,9 @@
 ---
-date: 2026-07-16
+date: 2026-06-07
+date_precision: day
 source: Bitcoin FilmFest
 url: https://bitcoinfilmfest.com/26/
 news_id: N0073
-date_precision: day
 source_url: https://bitcoinfilmfest.com/26/
 category: cinema
 ---

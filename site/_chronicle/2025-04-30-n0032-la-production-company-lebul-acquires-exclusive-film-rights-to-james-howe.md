@@ -1,10 +1,9 @@
 ---
-date: 2025-01-01
-date_precision: month
+date: 2025-04-30
+date_precision: day
 news_id: N0032
 source: decrypt.co
 url: https://decrypt.co/317143/welsh-man-bitcoin-landfill-hollywood
-display_date: Jan 2025
 source_url: https://decrypt.co/317143/welsh-man-bitcoin-landfill-hollywood
 category: cinema
 ---

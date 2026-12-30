@@ -1,5 +1,5 @@
 ---
-date: 2026-03-17
+date: 2026-03-04
 source: Variety
 url: https://variety.com/2026/film/global/thriller-lifehack-theatrical-release-in-u-s-1236679074/
 news_id: N0022

@@ -20,7 +20,7 @@
   "count_notes": [
     "Generated routes = 23 shared/core pages (including this site map) + 37 compatibility redirects + 78 film profiles + 21 company profiles + 45 filmmaker profiles + 30 Reel entries + 34 press-room pages + 1 presskit + 2 noindex builder/lab pages + 1 generated 404 page + 4 hub pages (/cinema/films/, /cinema/companies/, /cinema/people/, /reel/) = 276.",
     "Public/indexable routes = 236; excludes 37 noindex compatibility redirects, /effect-lab/, /lab/seats/, and the generated /404.html error page. The generated sitemap.xml lists these 236 pages plus 2 PDFs (238 entries).",
-    "The 151 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-29 production-config build."
+    "The 150 _chronicle files have output: false and create no individual routes (they render together on /reel/#chronicle); there is no newsletter collection in the current build. Counts were checked against the 2026-12-29 production-config build."
   ],
   "categories": [
     {
