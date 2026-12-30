@@ -2637,7 +2637,7 @@ body.is-navigating {
    screen instead, and never taller than the window below the menu. */
 .cinema-trailer-embed,
 .breakout .cinema-trailer-embed {
-  --trailer-w: min(calc(100cqw - 2 * var(--frame-side)), calc((100svh - var(--nav-height)) * 16 / 9));
+  --trailer-w: calc(100cqw - 2 * var(--frame-side)); /* owner rule: trailers fill the screen, no size cap */
   width: var(--trailer-w);
   max-width: none;
   margin-inline: calc(50% - var(--trailer-w) / 2);
@@ -6500,10 +6500,9 @@ body:has(.home-hero) .nav-current span[data-nav-current-label] { display: inline
   color: color-mix(in oklch, var(--color-paper) 74%, transparent);
 }
 
-/* Full screen width; on very wide or short screens the 16:9 picture is capped by
-   the viewport height and sits centred on the dark band. */
+/* Full screen width inside the frame bars; the 16:9 height follows. */
 .cinema-episodes-screen {
-  width: min(100%, calc(82svh * 16 / 9));
+  width: calc(100cqw - 2 * var(--frame-side));
   margin-inline: auto;
   aspect-ratio: 16 / 9;
   background: #000;
@@ -7963,3 +7962,23 @@ body:has(.powies-silver) .screen-canvas { background: #050506; color: #fff; }
     display: inline;
   }
 }
+
+/* Trailers page (/cinema/trailers/): the episode player with a grid instead of a filmstrip. */
+.trailers-page .trailers-head { margin-block-end: var(--space-md); }
+.trailers-page .cinema-episodes { margin-block-start: 0; padding-block-start: 0; }
+.trailers-page .cinema-episodes-now { padding-block-start: var(--space-md); }
+.trailers-page .trailers-film-link { margin: var(--space-xs) 0 0; }
+.trailers-page .trailers-film-link a { color: var(--color-paper); }
+.trailers-page .cinema-episodes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-lg) var(--space-md);
+  overflow: visible;
+  padding-inline: var(--frame-side);
+}
+.trailers-page .cinema-episodes-screen { width: 100%; scroll-margin-top: var(--nav-height); }
+.trailers-page .cinema-episodes-list { grid-auto-flow: row; grid-auto-columns: auto; scroll-snap-type: none; }
+.trailers-page .cinema-episodes-list li { width: auto; max-width: none; min-width: 0; }
+.trailers-page .cinema-episode { grid-template-columns: minmax(0, 1fr); grid-template-areas: "thumb" "name" "time"; align-content: start; }
+.trailers-page .cinema-episode-name { overflow: visible; white-space: normal; }
+.trailers-page .cinema-episode-thumb img { opacity: 0.85; }

@@ -2,14 +2,14 @@
 
 This is the builder-safe route inventory for the current Jekyll source. It replaces the older 64/66-route migration estimate, which mixed legacy source URLs with pages that now belong inside the Cinema and Reel hubs.
 
-## Current build counts (verified 2026-12-23)
+## Current build counts (verified 2026-12-29)
 
-- Generated HTML routes: 274
-- Public/indexable routes: 234
-- Shared/core pages: 22 (including this generated sitemap)
+- Generated HTML routes: 276
+- Public/indexable routes: 236
+- Shared/core pages: 23 (including this generated sitemap)
 - Compatibility redirect outputs: 37
 - Film profiles: 78
-- Company profiles: 20
+- Company profiles: 21
 - Filmmaker profiles: 45 (`/cinema/people/`)
 - Newsletter detail pages: 0
 - Reel detail pages: 30
@@ -18,11 +18,11 @@ This is the builder-safe route inventory for the current Jekyll source. It repla
 - Builder/lab routes excluded from indexing: 2 (`/effect-lab/`, `/lab/seats/`)
 - Legacy-only routes still requiring a decision: 48 planned rows
 
-The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-23; the generated `sitemap.xml` lists the 232 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
+The generated-route count includes the root route, `/sitemap/`, and the generated `/404.html`; the indexable count excludes all 37 compatibility redirects, both noindex builder/lab pages, and the 404 page. The 151 `_chronicle/` files have `output: false` and produce no routes. Counts were verified against the production-config build on 2026-12-29; the generated `sitemap.xml` lists the 236 indexable pages plus 2 PDFs. The human-readable `/sitemap/` is generated from Jekyll's pages and collections; do not copy counts into its template.
 
 ## Current public routes
 
-### Shared core and compatibility output (22 core + 4 collection hubs + 37 redirects; press pages below)
+### Shared core and compatibility output (23 core + 4 collection hubs + 37 redirects; press pages below)
 
 | Route | Source | State |
 |---|---|---|
@@ -33,6 +33,7 @@ The generated-route count includes the root route, `/sitemap/`, and the generate
 | `/25/` | `site/bff25.md` | implemented, canonical BFF'25 |
 | `/26/` | `site/26.md` | implemented |
 | `/27/` | `site/27.md` | implemented |
+| `/cinema/trailers/` | `site/cinema-trailers.md` | implemented, trailer player and grid |
 | `/awards/` | `site/awards.md` | implemented |
 | `/powies/` | `site/powies.md` | implemented, PoWies 2025 archive |
 | `/cinema/` | `site/cinema.md` | implemented, Cinema hub |
@@ -62,7 +63,7 @@ The 37 compatibility outputs and `/sitemap/` are listed separately so the indexa
 ### Collection routes
 
 - 78 film details under `/cinema/films/<slug>/`, from `site/_films/`.
-- 20 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
+- 21 company details under `/cinema/companies/<slug>/`, from `site/_companies/`.
 - 45 filmmaker details under `/cinema/people/<slug>/`, from `site/_people/`.
 - 30 Reel details under `/reel/<slug>/`, from `site/_reel/`; interviews, guest posts, and festival coverage share this collection.
 - 34 BFF’26 press-room pages under `/26/press/`, including the EN/PL hub, info-base, press articles and article stylesheet.
